@@ -1,0 +1,406 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dining &amp; Experience Gallery — Humsafar &amp; Boho</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#C59B3B',
+        'charcoal-crest': '#1C1B19',
+        'primary': '#1C1B19',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#1C1B19',
+        'on-primary-container': '#F5F3F0',
+        'secondary': '#785909',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#F5E4BC',
+        'on-secondary-container': '#3B2B04',
+        'tertiary': '#494740',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#E7E2D8',
+        'on-tertiary-container': '#1B1C1A',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FBF9F6',
+        'on-background': '#1B1C1A',
+        'surface': '#FBF9F6',
+        'surface-dim': '#DBDAD7',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F6F2EA',
+        'surface-container': '#EFE9DC',
+        'surface-container-high': '#E8E1D3',
+        'surface-container-highest': '#E1D9C9',
+        'on-surface': '#1B1C1A',
+        'surface-variant': '#E7E2D8',
+        'on-surface-variant': '#494740',
+        'outline': '#5C5951',
+        'outline-variant': '#CBC6BD',
+        'inverse-surface': '#1C1B19',
+        'inverse-on-surface': '#F5F3F0',
+        'inverse-primary': '#CAC6C2',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-secondary selection:text-on-secondary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Departure Board Ticker -->
+    <div class="bg-surface-container-lowest border-b border-outline-variant py-2 px-6">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+        <div class="flex items-center gap-6">
+          <span class="inline-flex items-center gap-2 font-mono text-mono-md text-secondary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">train</span>
+            <span data-design-text-token="mono-md">NOW BOARDING • HUMSAFAR EXPRESS</span>
+          </span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant hidden md:inline">
+            INDORE JN • MUMBAI CTRL • JAIPUR • BOHO SKY DECK
+          </span>
+        </div>
+        <a href="contact-reservation.html" class="font-mono text-mono-md text-primary hover:text-secondary transition-colors duration-state-change">
+          <span data-design-text-token="mono-md">FIRST-CLASS PASS: 15% OFF →</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Unified Desktop Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+        <a href="home-1.html" class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKVcdyAY9-_4ntR80DWqnQCxSjbgbi77fPfoHfF1gvET3v6KHY2-GOFvOJJdHlUA-QWVYeIsimMfeV7M1JZroot2EPLxObnYjGaa8iMRgUyIxHn8o5ktoZtnbDLRJGTW1FSLFERbVU_VAWYWXVb4nPCvRMo-F40KflA4DhhUUZuAOYZL4nESp42GSxcIzHj3lHnPa1JQhZypIqEV2UjsZXxV354vBI6Ip1sGEQoDwPgL_JkxxKkmuMbw" alt="Humsafar Restaurant Crest" class="w-12 h-12 rounded-full object-cover border border-secondary/50">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface tracking-wide">HUMSAFAR</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">&amp; BOHO TERRACE</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-8">
+          <a href="home-1.html" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change pb-1">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="dining-experience.html" aria-current="page" class="font-label text-label-lg text-secondary border-b-2 border-secondary pb-1">
+            <span data-design-text-token="label-lg">Experience Gallery</span>
+          </a>
+          <a href="contact-reservation.html" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change pb-1">
+            <span data-design-text-token="label-lg">Contact &amp; Reserve</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="contact-reservation.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-secondary text-on-secondary font-label text-label-lg hover:bg-secondary/90 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Claim 15% Pass</span>
+          </a>
+          <a href="contact-reservation.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg border border-primary/30 hover:bg-primary hover:text-on-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Reserve Table</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Gallery Header & Filter Bar -->
+      <section class="py-12 md:py-16 px-6 border-b border-outline-variant bg-surface">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-8">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">TWO-DECK VISUAL LOOKBOOK</span>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Dining &amp; Experience Gallery
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+              Step inside our brass-and-emerald railway carriages below, or look up to our arched bohemian cabanas on the terrace.
+            </p>
+          </div>
+
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Gallery filters" class="inline-flex flex-wrap gap-2 p-1 rounded-md bg-surface-container-low border border-outline-variant">
+              <button type="button" onclick="filterGallery(&#39;all&#39;)" id="gal-tab-all" aria-selected="true" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">All Moments</span>
+              </button>
+              <button type="button" onclick="filterGallery(&#39;train&#39;)" id="gal-tab-train" aria-selected="false" class="px-4 py-2 rounded bg-transparent text-on-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Train Hall</span>
+              </button>
+              <button type="button" onclick="filterGallery(&#39;boho&#39;)" id="gal-tab-boho" aria-selected="false" class="px-4 py-2 rounded bg-transparent text-on-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Boho Terrace</span>
+              </button>
+              <button type="button" onclick="filterGallery(&#39;culinary&#39;)" id="gal-tab-culinary" aria-selected="false" class="px-4 py-2 rounded bg-transparent text-on-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Culinary</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Two-Deck Visual Index Strip -->
+      <section class="py-6 px-6 bg-surface-container border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
+          <button type="button" onclick="filterGallery(&#39;train&#39;)" class="bg-surface-container-lowest border border-outline-variant hover:border-secondary rounded-md p-4 flex items-center justify-between gap-3 text-left transition-colors duration-state-change">
+            <div class="flex flex-col">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">DECK 01 • GROUND</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Humsafar Train Hall</span>
+            </div>
+            <span class="px-2.5 py-1 rounded-sm bg-secondary-container text-on-secondary-container font-mono text-mono-md font-bold">03</span>
+          </button>
+          <button type="button" onclick="filterGallery(&#39;boho&#39;)" class="bg-surface-container-lowest border border-outline-variant hover:border-secondary rounded-md p-4 flex items-center justify-between gap-3 text-left transition-colors duration-state-change">
+            <div class="flex flex-col">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">DECK 02 • ROOFTOP</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Boho Sky Terrace</span>
+            </div>
+            <span class="px-2.5 py-1 rounded-sm bg-secondary-container text-on-secondary-container font-mono text-mono-md font-bold">02</span>
+          </button>
+          <button type="button" onclick="filterGallery(&#39;culinary&#39;)" class="bg-surface-container-lowest border border-outline-variant hover:border-secondary rounded-md p-4 flex items-center justify-between gap-3 text-left transition-colors duration-state-change">
+            <div class="flex flex-col">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">KITCHEN • MULTI-CUISINE</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Signature Platters</span>
+            </div>
+            <span class="px-2.5 py-1 rounded-sm bg-primary-container text-on-primary-container font-mono text-mono-md font-bold">02</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Editorial Asymmetric Gallery Grid -->
+      <section class="py-12 px-6 bg-surface-container-lowest border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+
+          <!-- Train Hall Hero Card -->
+          <article data-gallery-cat="train" class="md:col-span-8 bg-surface-container-low border border-secondary/40 ring-1 ring-inset ring-secondary/15 rounded-md overflow-hidden flex flex-col">
+            <div class="p-2 pb-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKhB_faqACaNNPEoRWhNIsXNoyO0BsV0JpKupsBz-_xJfQzytCULx4xvfZY0gY2oXs3c3vRaDWFSmBsFd-DhVF5RtG19FrBqhtN8QINY3FAd0j5sYLFW6FhF1_Bd8PgoOb8e3U85_UAc_5X9-HzrzEFKrhfTb-zx8qfwWoIFNeXcPjHe9_noQSg9t3wfILUURo6t27RLvrazRoDpWyUV1nbQk_-1OqQpC7SG7n1tQhYQqKBxT22Lnmrg4LkDCvmkqlT_T2" alt="Miniature train passing Indore station signboard on dining table" class="w-full h-80 object-cover rounded-sm">
+            </div>
+            <div class="p-6 flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">PLATFORM 01 • INDORE SIGNBOARD</span>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Express Train Table Service</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Hot brass bowls delivered directly past your yellow station plaque.
+                </p>
+              </div>
+              <span class="px-3 py-1 rounded-sm bg-secondary text-on-secondary font-mono text-mono-md font-bold shrink-0">INDORE</span>
+            </div>
+          </article>
+
+          <!-- Boho Arched Portrait Card -->
+          <article data-gallery-cat="boho" class="md:col-span-4 bg-surface-container-low border border-secondary/40 ring-1 ring-inset ring-secondary/15 rounded-md p-4 flex flex-col justify-between gap-4">
+            <div class="rounded-t-full rounded-b overflow-hidden border border-secondary/30">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDj2a6ZzZj53aJGCx9WC_dttwTerAOcRSoPNl-ALo5TMWA-Io-b_DVKtVMKwBPsFjx--q93mKRlR_8RTa4ZFZu7NnCWHiIDc1nBcli93gN4Ps5ONvdKUxwl539Bfb1AIxNKfhi6H-2tssSWian2K6DCYUzwkfzwuXFqQgH4QR-2vFocZD4YKv6yLomJ02tSE8bCXVR5z-qzpHLWBImvOj3HV6KpJU2h-uZe-yO70CLnv4DD1rtT_idpOeBKhuwYG36muQ" alt="Boho rooftop bar pouring smoked botanical mocktail" class="w-full h-72 object-cover">
+            </div>
+            <div class="px-2 pb-2 flex flex-col gap-1">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">BOHO TERRACE • BAR</span>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Botanical &amp; Smoked Elixirs</h2>
+            </div>
+          </article>
+
+          <!-- Family Celebration -->
+          <article data-gallery-cat="train" class="md:col-span-5 bg-surface-container-low border border-outline-variant rounded-md overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFjo0vc7-KgUTm6rHneW8CE7bgCxcr3XorcsntSsZI9-ffL6LSgtbCo0wBXGvlsPp4klSADupG9kOhmU36IETf2iXLOBi3dozFJQXXOCug8-ycreGDTlwQXZOBQumoe2_jXQckWbbSQ8xoTlOrVfmpADMhot07QRxrd45RyUJGSYGUxMIqPBl-N7_1qh2b2f1L1dqYmfJ69lnT1ybqbMr3Moe2fYBQkaNv5Q241KyFymugxmUusq9ZmB5Ya5wotGsSPUQt" alt="Family celebrating dinner at Humsafar train booth" class="w-full h-72 object-cover">
+            <div class="p-6 flex flex-col gap-1">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">PLATFORM 02 • MUMBAI BOOTH</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Multi-Generational Gatherings</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Plush velvet booths built for lively family feasts and milestone nights.
+              </p>
+            </div>
+          </article>
+
+          <!-- Boho Cabana Night -->
+          <article data-gallery-cat="boho" class="md:col-span-7 bg-surface-container-low border border-secondary/40 ring-1 ring-inset ring-secondary/15 rounded-md overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgS1QueBUg8ryBA2Npi5GF5Yr_YkWGy58Qn7SexH6lpzEGAOppmjLBfkMGBZ7JmmTzJw9BC6HA2US4FNX5nCZfuyljVHk1-gMTVMg80HVsp3twxf5mGc7l37x9qz6ih-7BRbe2XawFIUMdVg0bbitfhqnxoJlpPjIFhdQBzQd17mRmm67s_cV7tvN9UHBCS8mfZZD1a4HRpPbQH_OBZPIDVKoGVqSKkPkjqqkaF1lMsmcoYQM_YjCc0vQVxrvqtcsDUqA" alt="Candlelit Boho rooftop cabana at night" class="w-full h-72 object-cover">
+            <div class="p-6 flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">HUMSAFAR TERRACE • ROOFTOP</span>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Starlit Boho Cabanas</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Open-air cushioned cabanas overlooking the city skyline at dusk.
+                </p>
+              </div>
+              <span class="px-3 py-1 rounded-sm bg-primary-container text-on-primary-container font-mono text-mono-md font-bold shrink-0">BOHO SKY</span>
+            </div>
+          </article>
+
+          <!-- Culinary 3-Up -->
+          <article data-gallery-cat="culinary" class="md:col-span-4 bg-surface-container-low border border-outline-variant rounded-md overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAG3bbvEjDExN8umD2Kabgc8QJUM9WEn6lg0dWX8gTLhzSKAsgVU5UOdl-41l_X3dXyPb_Eo0cmQp5NYqDWBo158ZraL_ONx5_BjUJkE63xTr95MTS1--yEheZ4yWjIMQtwkbh92iYAJJcgnoOuAHRPq8PoRD6LX4qheEz99RGClC42IY8TNiXrYB-tAffSS2XmyDEkNTnnlH1W5SmcIvNfvgkMUCfbQk-lQFJ8HlhROM_JtPYHtlxraMUjkw" alt="Humsafar Paneer Special curry and butter naan" class="w-full h-60 object-cover">
+            <div class="p-5 flex flex-col gap-1">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">CULINARY • INDIAN CUISINE</span>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Humsafar Paneer Special</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Velvety saffron-tomato paneer curry, Malai Kofta, and Rajwadi Paneer (₹280–₹320).
+              </p>
+            </div>
+          </article>
+
+          <article data-gallery-cat="culinary" class="md:col-span-4 bg-surface-container-low border border-outline-variant rounded-md overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrApsJeO_Q-20R899Hyr14Nd4lCxhFA8NyXRsm76mtDviHnY-_kxK-2ULDnae4axtqNf0dZ6ogGNMgDrd-aIoeDG3m0Fc93PKv1jNXFwq0YdjTguumynkOdsfxzPlqOgzGtmYWgf6R3-lvDQ3pt5XV0sup4hXXRG-9jUMEAqBCLQmgU3UvLHTJ0fGxl551YiTojmhhpk_1Au1Y3whfTL9ARCDju7vqsGKm6d8Km2rwvVTRG0-aLk3PnCloN5" alt="Tandoori Kebabs and Masala Chaap platter" class="w-full h-60 object-cover">
+            <div class="p-5 flex flex-col gap-1">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">CULINARY • KEBABS &amp; CHAAP</span>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Tandoori Kebabs &amp; Chaap</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Char-grilled Paneer Tikka, Hara Bhara Kebab, and Malai Soya Chaap (₹220–₹350).
+              </p>
+            </div>
+          </article>
+
+          <article data-gallery-cat="train" class="md:col-span-4 bg-surface-container-low border border-outline-variant rounded-md overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwCj9VeuAxv2U6IX2E70ItEIooOo-ps7cTwyZyar_9QQ8OmJMSKtDZId4z2nGUID2Hs9wqE5_Nozr1hbwprytg_Ht4hKCVqt3yTn8N_wiZjjwireFTiQpUxHTayIg6WQLuxKnxWdHqj7CxatywsKl6vi8WDbq-Wv4EIHPgFuxWajXiBZ11jdFgFl9oWF0ytIhRhvp3RSbvaZZAnleU2rg2M995bBe4v46W0NTPvXOZXkxy8gMdHECFHl7oVG8" alt="Humsafar Train Hall velvet seating and central green-turf railway track" class="w-full h-60 object-cover">
+            <div class="p-5 flex flex-col gap-1">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">MAIN DECK • AMBIENCE</span>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">The Grand Express Hall</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Crimson velvet seating, golden ceiling medallions, and central rail tracks past Surat &amp; Mumbai.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Bottom CTA Strip -->
+      <section class="py-14 px-6 bg-surface">
+        <div class="max-w-7xl mx-auto bg-secondary-container/45 border border-secondary/40 rounded-md p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-secondary-container">READY TO BOARD?</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Book Your Station Booth or Boho Cabana
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Register online to unlock your instant 15% VIP dine-in discount pass.
+            </p>
+          </div>
+          <a href="contact-reservation.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-secondary text-on-secondary font-label text-label-lg hover:bg-secondary/90 transition-colors duration-state-change ease-state-change shrink-0">
+            <span data-design-text-token="label-lg">Claim 15% Pass</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Unified Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant py-10 px-6">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKVcdyAY9-_4ntR80DWqnQCxSjbgbi77fPfoHfF1gvET3v6KHY2-GOFvOJJdHlUA-QWVYeIsimMfeV7M1JZroot2EPLxObnYjGaa8iMRgUyIxHn8o5ktoZtnbDLRJGTW1FSLFERbVU_VAWYWXVb4nPCvRMo-F40KflA4DhhUUZuAOYZL4nESp42GSxcIzHj3lHnPa1JQhZypIqEV2UjsZXxV354vBI6Ip1sGEQoDwPgL_JkxxKkmuMbw" alt="Humsafar Crest" class="w-10 h-10 rounded-full object-cover border border-secondary/40">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Humsafar Restaurant &amp; Boho at Humsafar Terrace</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Open Daily • 12:00 PM – 11:30 PM • Multi-Cuisine &amp; Rooftop Lounge</span>
+          </div>
+        </div>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md text-outline">TASTE FROM ALL THE CORNER</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function filterGallery(cat) {
+      ['all', 'train', 'boho', 'culinary'].forEach(function (t) {
+        const btn = document.getElementById('gal-tab-' + t);
+        if (t === cat) {
+          btn.setAttribute('aria-selected', 'true');
+          btn.className = 'px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-lg transition-colors duration-state-change';
+        } else {
+          btn.setAttribute('aria-selected', 'false');
+          btn.className = 'px-4 py-2 rounded bg-transparent text-on-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change';
+        }
+      });
+
+      document.querySelectorAll('[data-gallery-cat]').forEach(function (card) {
+        card.hidden = !(cat === 'all' || card.getAttribute('data-gallery-cat') === cat);
+      });
+    }
+
+    (function () {
+      if (new URLSearchParams(window.location.search).get('home') === '2') {
+        document.querySelectorAll('a[href="home-1.html"]').forEach(function (a) {
+          a.setAttribute('href', 'home-2.html');
+        });
+        document.querySelectorAll('a[href="dining-experience.html"]').forEach(function (a) {
+          a.setAttribute('href', 'dining-experience.html?home=2');
+        });
+        document.querySelectorAll('a[href="contact-reservation.html"]').forEach(function (a) {
+          a.setAttribute('href', 'contact-reservation.html?home=2');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
